@@ -1,0 +1,7 @@
+image_id: 5513052
+url: https://bugwoodcloud.org/images/384x256/5513052.jpg
+alt_text: Image: 5513052
+disease: anthracnose
+pathogen: Colletotrichum orbiculare
+type: Foliage
+photographer: Photo by Gerald Holmes

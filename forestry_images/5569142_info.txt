@@ -1,0 +1,7 @@
+image_id: 5569142
+url: https://bugwoodcloud.org/images/384x256/5569142.jpg
+alt_text: Image: 5569142
+disease: sugar maple
+pathogen: Acer saccharum
+type: Stem(s)
+photographer: Photo by Steven Katovich

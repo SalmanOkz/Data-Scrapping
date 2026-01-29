@@ -1,0 +1,7 @@
+image_id: 5360709
+url: https://bugwoodcloud.org/images/384x256/5360709.jpg
+alt_text: Image: 5360709
+disease: cottony maple scale
+pathogen: Neopulvinaria innumerabilis
+type: Adult(s)
+photographer: Photo by Eugene E. Nelson

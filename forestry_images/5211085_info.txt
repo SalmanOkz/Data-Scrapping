@@ -1,0 +1,7 @@
+image_id: 5211085
+url: https://bugwoodcloud.org/images/384x256/5211085.jpg
+alt_text: Image: 5211085
+disease: maple bladdergall mite
+pathogen: Vasates quadripedes
+type: Damage
+photographer: Photo by Cheryl Moorehead

@@ -1,0 +1,7 @@
+image_id: 1577098
+url: https://bugwoodcloud.org/images/384x256/1577098.jpg
+alt_text: Image: 1577098
+disease: anthracnose
+pathogen: Colletotrichum orbiculare
+type: Fruit(s)
+photographer: Photo by Gerald Holmes

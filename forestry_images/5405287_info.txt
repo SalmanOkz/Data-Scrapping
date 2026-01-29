@@ -1,0 +1,7 @@
+image_id: 5405287
+url: https://bugwoodcloud.org/images/384x256/5405287.jpg
+alt_text: Image: 5405287
+disease: anthracnose
+pathogen: Discula
+type: Symptoms
+photographer: Photo by Paul Bachi

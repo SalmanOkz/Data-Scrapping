@@ -1,0 +1,7 @@
+image_id: 1492156
+url: https://bugwoodcloud.org/images/384x256/1492156.jpg
+alt_text: Image: 1492156
+disease: anthracnose
+pathogen: Colletotrichum spp.
+type: Symptoms
+photographer: Photo by University of Georgia Plant Pathology

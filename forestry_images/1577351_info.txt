@@ -1,0 +1,7 @@
+image_id: 1577351
+url: https://bugwoodcloud.org/images/384x256/1577351.jpg
+alt_text: Image: 1577351
+disease: anthracnose
+pathogen: Colletotrichum orbiculare
+type: Symptoms
+photographer: Photo by Gerald Holmes

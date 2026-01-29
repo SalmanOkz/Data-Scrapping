@@ -1,0 +1,7 @@
+image_id: 2139065
+url: https://bugwoodcloud.org/images/384x256/2139065.jpg
+alt_text: Image: 2139065
+disease: leaf blister of maple
+pathogen: Taphrina sacchari
+type: Symptoms
+photographer: Photo by John Guyon

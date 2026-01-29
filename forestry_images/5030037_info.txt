@@ -1,0 +1,7 @@
+image_id: 5030037
+url: https://bugwoodcloud.org/images/384x256/5030037.jpg
+alt_text: Image: 5030037
+disease: maple
+pathogen: Acer spp.
+type: Tree(s)
+photographer: Photo by Joseph OBrien

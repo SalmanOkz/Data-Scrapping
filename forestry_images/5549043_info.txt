@@ -1,0 +1,7 @@
+image_id: 5549043
+url: https://bugwoodcloud.org/images/384x256/5549043.jpg
+alt_text: Image: 5549043
+disease: anthracnose
+pathogen: Gloeosporium coryli
+type: Symptoms
+photographer: Photo by Penn State Department of Plant Pathology & Environmental Microbiology Archives

@@ -1,0 +1,7 @@
+image_id: 5405260
+url: https://bugwoodcloud.org/images/384x256/5405260.jpg
+alt_text: Image: 5405260
+disease: anthracnose
+pathogen: Aureobasidium apocryptum
+type: Asexual Spore
+photographer: Photo by Paul Bachi

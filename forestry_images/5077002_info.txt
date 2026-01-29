@@ -1,0 +1,7 @@
+image_id: 5077002
+url: https://bugwoodcloud.org/images/384x256/5077002.jpg
+alt_text: Image: 5077002
+disease: anthracnose
+pathogen: Colletotrichum orbiculare
+type: Symptoms
+photographer: Photo by David B. Langston

@@ -1,0 +1,7 @@
+image_id: 5357528
+url: https://bugwoodcloud.org/images/384x256/5357528.jpg
+alt_text: Image: 5357528
+disease: bean anthracnose
+pathogen: Colletotrichum lindemuthianum
+type: Symptoms
+photographer: Photo by Howard F. Schwartz

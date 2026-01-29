@@ -1,0 +1,7 @@
+image_id: 5434311
+url: https://bugwoodcloud.org/images/384x256/5434311.jpg
+alt_text: Image: 5434311
+disease: walnut anthracnose
+pathogen: Ophiognomonia leptostyla
+type: Symptoms
+photographer: Photo by Lorraine Graney

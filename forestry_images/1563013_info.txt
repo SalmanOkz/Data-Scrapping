@@ -1,0 +1,7 @@
+image_id: 1563013
+url: https://bugwoodcloud.org/images/384x256/1563013.jpg
+alt_text: Image: 1563013
+disease: anthracnose
+pathogen: Colletotrichum orbiculare
+type: Sign
+photographer: Photo by Charles Averre

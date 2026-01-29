@@ -1,0 +1,7 @@
+image_id: 5629045
+url: https://bugwoodcloud.org/images/384x256/5629045.jpg
+alt_text: Image: 5629045
+disease: chili anthracnose
+pathogen: Colletotrichum capsici
+type: Damage
+photographer: Photo by Thirunarayanan Perumal

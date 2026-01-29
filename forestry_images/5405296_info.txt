@@ -1,0 +1,7 @@
+image_id: 5405296
+url: https://bugwoodcloud.org/images/384x256/5405296.jpg
+alt_text: Image: 5405296
+disease: anthracnose
+pathogen: Discula
+type: Sign
+photographer: Photo by Paul Bachi

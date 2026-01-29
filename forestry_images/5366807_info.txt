@@ -1,0 +1,7 @@
+image_id: 5366807
+url: https://bugwoodcloud.org/images/384x256/5366807.jpg
+alt_text: Image: 5366807
+disease: anthracnose
+pathogen: Apiognomonia spp.
+type: Sign
+photographer: Photo by William Jacobi

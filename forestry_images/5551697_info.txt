@@ -1,0 +1,7 @@
+image_id: 5551697
+url: https://bugwoodcloud.org/images/384x256/5551697.jpg
+alt_text: Image: 5551697
+disease: anthracnose (general)
+pathogen: 
+type: Symptoms
+photographer: Photo by Rebecca Melanson

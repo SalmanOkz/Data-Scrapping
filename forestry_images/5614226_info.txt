@@ -1,0 +1,7 @@
+image_id: 5614226
+url: https://bugwoodcloud.org/images/384x256/5614226.jpg
+alt_text: Image: 5614226
+disease: sycamore anthracnose
+pathogen: Apiognomonia veneta
+type: Symptoms
+photographer: Photo by Nancy Gregory

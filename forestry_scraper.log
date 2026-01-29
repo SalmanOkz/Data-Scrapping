@@ -1,0 +1,129 @@
+2026-01-20 01:58:49,516 - INFO - Chrome WebDriver initialized (debug_mode=False)
+2026-01-20 01:58:49,517 - INFO - Navigating to https://www.forestryimages.org/search?q=+maple+Anthracnose
+2026-01-20 01:58:51,140 - INFO - Waiting for page to load...
+2026-01-20 01:58:56,156 - INFO - Content detected on page
+2026-01-20 01:58:56,156 - INFO - Starting enhanced scrolling...
+2026-01-20 01:58:56,169 - INFO - Initial images detected
+2026-01-20 01:58:58,216 - INFO - Found 52 images after scroll 1
+2026-01-20 01:58:58,226 - INFO - No more content to load
+2026-01-20 01:58:59,234 - INFO - Waiting for images to load...
+2026-01-20 01:59:02,247 - INFO - Browser sees 52 img elements
+2026-01-20 01:59:02,259 - INFO - Page source length: 89618 characters
+2026-01-20 01:59:02,262 - INFO - Target HTML structure found in page source!
+2026-01-20 01:59:04,394 - INFO - Browser closed successfully
+2026-01-20 01:59:04,423 - INFO - Trying multiple parsing strategies...
+2026-01-20 01:59:04,424 - INFO - Strategy 1: Looking for exact container structure...
+2026-01-20 01:59:04,426 - INFO - Strategy 2: Looking for parent containers...
+2026-01-20 01:59:04,428 - INFO - Found 50 parent containers
+2026-01-20 01:59:04,430 - INFO - Strategy 3: Looking for direct image tags...
+2026-01-20 01:59:04,431 - INFO - Found 50 direct image tags
+2026-01-20 01:59:04,431 - INFO - Total images parsed: 50
+2026-01-20 01:59:04,431 - INFO - Successfully extracted 50 images
+2026-01-20 01:59:04,432 - INFO - First 5 image URLs found:
+2026-01-20 01:59:04,432 - INFO -   1. 5430489: https://bugwoodcloud.org/images/384x256/5430489.jpg
+2026-01-20 01:59:04,432 - INFO -   2. 5405253: https://bugwoodcloud.org/images/384x256/5405253.jpg
+2026-01-20 01:59:04,432 - INFO -   3. 5503766: https://bugwoodcloud.org/images/384x256/5503766.jpg
+2026-01-20 01:59:04,433 - INFO -   4. 5499445: https://bugwoodcloud.org/images/384x256/5499445.jpg
+2026-01-20 01:59:04,433 - INFO -   5. 5510520: https://bugwoodcloud.org/images/384x256/5510520.jpg
+2026-01-20 01:59:04,433 - INFO - [1/50] Downloading: 5430489
+2026-01-20 01:59:04,854 - INFO -   ✓ Saved: 5430489.jpg (12103 bytes)
+2026-01-20 01:59:05,156 - INFO - [2/50] Downloading: 5405253
+2026-01-20 01:59:05,548 - INFO -   ✓ Saved: 5405253.jpg (20471 bytes)
+2026-01-20 01:59:05,849 - INFO - [3/50] Downloading: 5503766
+2026-01-20 01:59:06,244 - INFO -   ✓ Saved: 5503766.jpg (28767 bytes)
+2026-01-20 01:59:06,545 - INFO - [4/50] Downloading: 5499445
+2026-01-20 01:59:06,987 - INFO -   ✓ Saved: 5499445.jpg (25898 bytes)
+2026-01-20 01:59:07,288 - INFO - [5/50] Downloading: 5510520
+2026-01-20 01:59:07,713 - INFO -   ✓ Saved: 5510520.jpg (14295 bytes)
+2026-01-20 01:59:08,014 - INFO - [6/50] Downloading: 5503767
+2026-01-20 01:59:08,417 - INFO -   ✓ Saved: 5503767.jpg (12121 bytes)
+2026-01-20 01:59:08,717 - INFO - [7/50] Downloading: 5530927
+2026-01-20 01:59:09,145 - INFO -   ✓ Saved: 5530927.jpg (27160 bytes)
+2026-01-20 01:59:09,445 - INFO - [8/50] Downloading: 5503757
+2026-01-20 01:59:09,870 - INFO -   ✓ Saved: 5503757.jpg (21818 bytes)
+2026-01-20 01:59:10,171 - INFO - [9/50] Downloading: 5405298
+2026-01-20 01:59:10,554 - INFO -   ✓ Saved: 5405298.jpg (7081 bytes)
+2026-01-20 01:59:10,855 - INFO - [10/50] Downloading: 5430491
+2026-01-20 01:59:11,268 - INFO -   ✓ Saved: 5430491.jpg (15563 bytes)
+2026-01-20 01:59:11,569 - INFO - [11/50] Downloading: 5405254
+2026-01-20 01:59:11,995 - INFO -   ✓ Saved: 5405254.jpg (20396 bytes)
+2026-01-20 01:59:12,296 - INFO - [12/50] Downloading: 5503768
+2026-01-20 01:59:12,706 - INFO -   ✓ Saved: 5503768.jpg (10110 bytes)
+2026-01-20 01:59:13,010 - INFO - [13/50] Downloading: 5499446
+2026-01-20 01:59:13,461 - INFO -   ✓ Saved: 5499446.jpg (26842 bytes)
+2026-01-20 01:59:13,762 - INFO - [14/50] Downloading: 5510521
+2026-01-20 01:59:14,185 - INFO -   ✓ Saved: 5510521.jpg (13033 bytes)
+2026-01-20 01:59:14,486 - INFO - [15/50] Downloading: 5510523
+2026-01-20 01:59:14,925 - INFO -   ✓ Saved: 5510523.jpg (14119 bytes)
+2026-01-20 01:59:15,227 - INFO - [16/50] Downloading: 5530928
+2026-01-20 01:59:15,639 - INFO -   ✓ Saved: 5530928.jpg (15859 bytes)
+2026-01-20 01:59:15,939 - INFO - [17/50] Downloading: 5511594
+2026-01-20 01:59:16,322 - INFO -   ✓ Saved: 5511594.jpg (11092 bytes)
+2026-01-20 01:59:16,623 - INFO - [18/50] Downloading: 5503752
+2026-01-20 01:59:17,008 - INFO -   ✓ Saved: 5503752.jpg (14105 bytes)
+2026-01-20 01:59:17,309 - INFO - [19/50] Downloading: 5614235
+2026-01-20 01:59:17,877 - INFO -   ✓ Saved: 5614235.jpg (91335 bytes)
+2026-01-20 01:59:18,178 - INFO - [20/50] Downloading: 5405255
+2026-01-20 01:59:18,579 - INFO -   ✓ Saved: 5405255.jpg (22444 bytes)
+2026-01-20 01:59:18,880 - INFO - [21/50] Downloading: 5503769
+2026-01-20 01:59:19,285 - INFO -   ✓ Saved: 5503769.jpg (15297 bytes)
+2026-01-20 01:59:19,586 - INFO - [22/50] Downloading: 5499447
+2026-01-20 01:59:20,003 - INFO -   ✓ Saved: 5499447.jpg (27235 bytes)
+2026-01-20 01:59:20,304 - INFO - [23/50] Downloading: 5510522
+2026-01-20 01:59:20,700 - INFO -   ✓ Saved: 5510522.jpg (10278 bytes)
+2026-01-20 01:59:21,001 - INFO - [24/50] Downloading: 5510524
+2026-01-20 01:59:21,402 - INFO -   ✓ Saved: 5510524.jpg (16489 bytes)
+2026-01-20 01:59:21,703 - INFO - [25/50] Downloading: 4212082
+2026-01-20 01:59:22,115 - INFO -   ✓ Saved: 4212082.jpg (21859 bytes)
+2026-01-20 01:59:22,415 - INFO - [26/50] Downloading: 5529721
+2026-01-20 01:59:22,810 - WARNING -   Not an image: application/octet-stream
+2026-01-20 01:59:22,811 - INFO - [27/50] Downloading: 5405258
+2026-01-20 01:59:23,559 - INFO -   ✓ Saved: 5405258.jpg (29191 bytes)
+2026-01-20 01:59:23,860 - INFO - [28/50] Downloading: 5503774
+2026-01-20 01:59:24,584 - INFO -   ✓ Saved: 5503774.jpg (15804 bytes)
+2026-01-20 01:59:24,885 - INFO - [29/50] Downloading: 5503773
+2026-01-20 01:59:25,600 - INFO -   ✓ Saved: 5503773.jpg (9833 bytes)
+2026-01-20 01:59:25,915 - INFO - [30/50] Downloading: 5503770
+2026-01-20 01:59:26,639 - INFO -   ✓ Saved: 5503770.jpg (13503 bytes)
+2026-01-20 01:59:26,940 - INFO - [31/50] Downloading: 5499448
+2026-01-20 01:59:27,666 - INFO -   ✓ Saved: 5499448.jpg (15234 bytes)
+2026-01-20 01:59:27,967 - INFO - [32/50] Downloading: 5529728
+2026-01-20 01:59:28,666 - WARNING -   Not an image: application/octet-stream
+2026-01-20 01:59:28,666 - INFO - [33/50] Downloading: 5368476
+2026-01-20 01:59:29,393 - INFO -   ✓ Saved: 5368476.jpg (10602 bytes)
+2026-01-20 01:59:29,693 - INFO - [34/50] Downloading: 5529727
+2026-01-20 01:59:30,436 - WARNING -   Not an image: application/octet-stream
+2026-01-20 01:59:30,437 - INFO - [35/50] Downloading: 5405259
+2026-01-20 01:59:30,867 - INFO -   ✓ Saved: 5405259.jpg (18867 bytes)
+2026-01-20 01:59:31,168 - INFO - [36/50] Downloading: 5405256
+2026-01-20 01:59:31,560 - INFO -   ✓ Saved: 5405256.jpg (22247 bytes)
+2026-01-20 01:59:31,860 - INFO - [37/50] Downloading: 5510525
+2026-01-20 01:59:32,310 - INFO -   ✓ Saved: 5510525.jpg (37386 bytes)
+2026-01-20 01:59:32,611 - INFO - [38/50] Downloading: 5503771
+2026-01-20 01:59:33,040 - INFO -   ✓ Saved: 5503771.jpg (13201 bytes)
+2026-01-20 01:59:33,342 - INFO - [39/50] Downloading: 5499449
+2026-01-20 01:59:33,804 - INFO -   ✓ Saved: 5499449.jpg (20382 bytes)
+2026-01-20 01:59:34,104 - INFO - [40/50] Downloading: 5530925
+2026-01-20 01:59:34,515 - INFO -   ✓ Saved: 5530925.jpg (25865 bytes)
+2026-01-20 01:59:34,816 - INFO - [41/50] Downloading: 5503750
+2026-01-20 01:59:35,226 - INFO -   ✓ Saved: 5503750.jpg (16604 bytes)
+2026-01-20 01:59:35,527 - INFO - [42/50] Downloading: 5405262
+2026-01-20 01:59:35,941 - INFO -   ✓ Saved: 5405262.jpg (8253 bytes)
+2026-01-20 01:59:36,241 - INFO - [43/50] Downloading: 5405252
+2026-01-20 01:59:36,668 - INFO -   ✓ Saved: 5405252.jpg (18498 bytes)
+2026-01-20 01:59:36,969 - INFO - [44/50] Downloading: 5405257
+2026-01-20 01:59:37,375 - INFO -   ✓ Saved: 5405257.jpg (24131 bytes)
+2026-01-20 01:59:37,675 - INFO - [45/50] Downloading: 5510526
+2026-01-20 01:59:38,126 - INFO -   ✓ Saved: 5510526.jpg (34319 bytes)
+2026-01-20 01:59:38,426 - INFO - [46/50] Downloading: 5503772
+2026-01-20 01:59:38,812 - INFO -   ✓ Saved: 5503772.jpg (11942 bytes)
+2026-01-20 01:59:39,113 - INFO - [47/50] Downloading: 5499450
+2026-01-20 01:59:39,551 - INFO -   ✓ Saved: 5499450.jpg (17403 bytes)
+2026-01-20 01:59:39,852 - INFO - [48/50] Downloading: 5530926
+2026-01-20 01:59:40,275 - INFO -   ✓ Saved: 5530926.jpg (26890 bytes)
+2026-01-20 01:59:40,576 - INFO - [49/50] Downloading: 5503751
+2026-01-20 01:59:40,987 - INFO -   ✓ Saved: 5503751.jpg (13990 bytes)
+2026-01-20 01:59:41,287 - INFO - [50/50] Downloading: 5405297
+2026-01-20 01:59:41,692 - INFO -   ✓ Saved: 5405297.jpg (9915 bytes)
+2026-01-20 01:59:41,992 - WARNING - 3 images failed to download
+2026-01-20 01:59:41,995 - INFO - Downloaded 47/50 images

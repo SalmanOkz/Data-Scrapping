@@ -1,0 +1,7 @@
+image_id: 5612744
+url: https://bugwoodcloud.org/images/384x256/5612744.jpg
+alt_text: Image: 5612744
+disease: anthracnose
+pathogen: Colletotrichum truncatum
+type: Symptoms
+photographer: Photo by Nancy Gregory

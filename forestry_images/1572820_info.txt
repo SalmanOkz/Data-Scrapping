@@ -1,0 +1,7 @@
+image_id: 1572820
+url: https://bugwoodcloud.org/images/384x256/1572820.jpg
+alt_text: Image: 1572820
+disease: anthracnose
+pathogen: Colletotrichum acutatum
+type: Fruit(s)
+photographer: Photo by Gerald Holmes

@@ -1,0 +1,7 @@
+image_id: 5368475
+url: https://bugwoodcloud.org/images/384x256/5368475.jpg
+alt_text: Image: 5368475
+disease: anthracnose
+pathogen: Monostichella spp.
+type: Sign
+photographer: Photo by Paul Bachi

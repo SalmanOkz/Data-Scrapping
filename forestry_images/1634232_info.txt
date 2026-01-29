@@ -1,0 +1,7 @@
+image_id: 1634232
+url: https://bugwoodcloud.org/images/384x256/1634232.jpg
+alt_text: Image: 1634232
+disease: anthracnose
+pathogen: Colletotrichum graminicola
+type: Symptoms
+photographer: Photo by Penn State Department of Plant Pathology & Environmental Microbiology Archives

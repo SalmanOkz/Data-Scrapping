@@ -1,0 +1,7 @@
+image_id: 5507875
+url: https://bugwoodcloud.org/images/384x256/5507875.jpg
+alt_text: Image: 5507875
+disease: dogwood anthracnose
+pathogen: Discula destructiva
+type: Symptoms
+photographer: Photo by George Hudler

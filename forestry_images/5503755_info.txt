@@ -1,0 +1,7 @@
+image_id: 5503755
+url: https://bugwoodcloud.org/images/384x256/5503755.jpg
+alt_text: Image: 5503755
+disease: anthracnose
+pathogen: Colletotrichum spp.
+type: Fruiting Bodies
+photographer: Photo by Bruce Watt

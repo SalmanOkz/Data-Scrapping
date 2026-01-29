@@ -1,0 +1,7 @@
+image_id: 5511592
+url: https://bugwoodcloud.org/images/384x256/5511592.jpg
+alt_text: Image: 5511592
+disease: sycamore anthracnose
+pathogen: Apiognomonia veneta
+type: Sign
+photographer: Photo by Ward Upham

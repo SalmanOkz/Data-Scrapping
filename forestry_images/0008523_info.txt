@@ -1,0 +1,7 @@
+image_id: 0008523
+url: https://bugwoodcloud.org/images/384x256/0008523.jpg
+alt_text: Image: 0008523
+disease: maple
+pathogen: Acer spp.
+type: Twig(s)/Shoot(s)
+photographer: Photo by Paul Wray

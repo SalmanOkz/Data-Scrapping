@@ -1,0 +1,7 @@
+image_id: 3036029
+url: https://bugwoodcloud.org/images/384x256/3036029.jpg
+alt_text: Image: 3036029
+disease: Verticillium wilt
+pathogen: Verticillium alboatrum
+type: Symptoms
+photographer: Photo by Robert L. Anderson

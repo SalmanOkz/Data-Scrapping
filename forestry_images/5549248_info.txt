@@ -1,0 +1,7 @@
+image_id: 5549248
+url: https://bugwoodcloud.org/images/384x256/5549248.jpg
+alt_text: Image: 5549248
+disease: bitter rot and anthracnose
+pathogen: Colletotrichum gloeosporioides
+type: Symptoms
+photographer: Photo by Penn State Department of Plant Pathology & Environmental Microbiology Archives

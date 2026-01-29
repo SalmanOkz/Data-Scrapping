@@ -1,0 +1,7 @@
+image_id: 3035069
+url: https://bugwoodcloud.org/images/384x256/3035069.jpg
+alt_text: Image: 3035069
+disease: anthracnose
+pathogen: Colletotrichum acutatum
+type: Symptoms
+photographer: Photo by Robert L. Anderson

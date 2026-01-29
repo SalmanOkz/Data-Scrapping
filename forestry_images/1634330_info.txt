@@ -1,0 +1,7 @@
+image_id: 1634330
+url: https://bugwoodcloud.org/images/384x256/1634330.jpg
+alt_text: Image: 1634330
+disease: sycamore anthracnose
+pathogen: Apiognomonia veneta
+type: Symptoms
+photographer: Photo by Penn State Department of Plant Pathology & Environmental Microbiology Archives

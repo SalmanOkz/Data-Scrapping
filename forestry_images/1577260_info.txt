@@ -1,0 +1,7 @@
+image_id: 1577260
+url: https://bugwoodcloud.org/images/384x256/1577260.jpg
+alt_text: Image: 1577260
+disease: anthracnose
+pathogen: Colletotrichum spp.
+type: Fruit(s)
+photographer: Photo by Gerald Holmes

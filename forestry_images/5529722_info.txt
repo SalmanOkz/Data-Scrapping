@@ -1,0 +1,7 @@
+image_id: 5529722
+url: https://bugwoodcloud.org/images/384x256/5529722.jpg
+alt_text: Image: 5529722
+disease: anthracnose
+pathogen: Aureobasidium apocryptum
+type: Sign
+photographer: Photo by Bruce Watt

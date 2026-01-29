@@ -1,0 +1,7 @@
+image_id: 5407876
+url: https://bugwoodcloud.org/images/384x256/5407876.jpg
+alt_text: Image: 5407876
+disease: anthracnose
+pathogen: Colletotrichum acutatum
+type: Symptoms
+photographer: Photo by John Hartman

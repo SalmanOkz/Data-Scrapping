@@ -1,0 +1,7 @@
+image_id: 5368477
+url: https://bugwoodcloud.org/images/384x256/5368477.jpg
+alt_text: Image: 5368477
+disease: anthracnose
+pathogen: Colletotrichum graminicola
+type: Symptoms
+photographer: Photo by Jeff Sexton

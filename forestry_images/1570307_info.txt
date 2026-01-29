@@ -1,0 +1,7 @@
+image_id: 1570307
+url: https://bugwoodcloud.org/images/384x256/1570307.jpg
+alt_text: Image: 1570307
+disease: anthracnose
+pathogen: Colletotrichum graminicola
+type: Asexual Spore
+photographer: Photo by Gerald Holmes

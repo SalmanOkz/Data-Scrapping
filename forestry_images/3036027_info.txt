@@ -1,0 +1,7 @@
+image_id: 3036027
+url: https://bugwoodcloud.org/images/384x256/3036027.jpg
+alt_text: Image: 3036027
+disease: drought
+pathogen: 
+type: Damage
+photographer: Photo by Robert L. Anderson

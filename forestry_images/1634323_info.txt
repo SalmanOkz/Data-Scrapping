@@ -1,0 +1,7 @@
+image_id: 1634323
+url: https://bugwoodcloud.org/images/384x256/1634323.jpg
+alt_text: Image: 1634323
+disease: ash anthracnose
+pathogen: Gnomoniella fraxini
+type: Symptoms
+photographer: Photo by Penn State Department of Plant Pathology & Environmental Microbiology Archives

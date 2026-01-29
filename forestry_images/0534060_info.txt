@@ -1,0 +1,7 @@
+image_id: 0534060
+url: https://bugwoodcloud.org/images/384x256/0534060.jpg
+alt_text: Image: 0534060
+disease: tar spot of maple
+pathogen: Rhytisma acerinum
+type: Symptoms
+photographer: Photo by Frantisek Soukup

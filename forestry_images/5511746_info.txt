@@ -1,0 +1,7 @@
+image_id: 5511746
+url: https://bugwoodcloud.org/images/384x256/5511746.jpg
+alt_text: Image: 5511746
+disease: anthracnose
+pathogen: Colletotrichum spp.
+type: Symptoms
+photographer: Photo by Brian Olson

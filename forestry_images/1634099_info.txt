@@ -1,0 +1,7 @@
+image_id: 1634099
+url: https://bugwoodcloud.org/images/384x256/1634099.jpg
+alt_text: Image: 1634099
+disease: anthracnose
+pathogen: Colletotrichum dracaenophilum
+type: Symptoms
+photographer: Photo by Penn State Department of Plant Pathology & Environmental Microbiology Archives

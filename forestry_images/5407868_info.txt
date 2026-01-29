@@ -1,0 +1,7 @@
+image_id: 5407868
+url: https://bugwoodcloud.org/images/384x256/5407868.jpg
+alt_text: Image: 5407868
+disease: bitter rot and anthracnose
+pathogen: Colletotrichum gloeosporioides
+type: Symptoms
+photographer: Photo by Paul Bachi

@@ -1,0 +1,7 @@
+image_id: 1568069
+url: https://bugwoodcloud.org/images/384x256/1568069.jpg
+alt_text: Image: 1568069
+disease: anthracnose
+pathogen: Colletotrichum spp.
+type: Sign
+photographer: Photo by Edward Sikora
